@@ -14,6 +14,8 @@
 
 
 #/////////////////////////////
+
+
 #constructor=__init__ fn execute when obj is created.  
 
 # class Student:
@@ -34,7 +36,7 @@
 
 # s1=Student("roman",19)
 # s2=Student("karan",22)
-# mportant Difference
+# important Difference
 # Local Variable
 # name
 # temporary
@@ -111,6 +113,7 @@
 # abstraction= hiding implementation details of class and showing ony essential feature to  eg : car engine unnecesasary hiding showing only necesary
 
 # ////////    /// //  /   /   /   /   /   /   /   /
+
 # encapsulation= wrapping data into a single unit called class
 
 # # //////  /// /   /   /   //  //  /   /   /   /   /

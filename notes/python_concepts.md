@@ -212,6 +212,10 @@ def say_hello(name):
 # *args: variable number of positional arguments
 def sum_all(*args):
     return sum(args)
+    def fn(*args)
+                print(args)
+    fn
+    (1,2,3,4,5,50)
 
 # **kwargs: variable number of keyword arguments
 def print_info(**kwargs):

@@ -1,0 +1,6 @@
+name=input("enter your name ")
+rollno=int(input("enter ut roll num :"))
+print("ur name is",name )
+print("ur name is",name )
+print("ur name is",name )
+print(rollno)
